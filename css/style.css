@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+VA:wght@100..400&display=swap" rel="stylesheet');
+
+* {
+    margin: 0;
+}
+header {
+    background-image: url("../img/Hobby.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    position: relative;
+}
+
+header nav {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    text-shadow: 2px 2px 5px black;
+}
+
+h1 {
+    text-shadow: 2px 2px 5px black;
+    font-family: 'Playwrite DE VA', cursive;
+}
+
+h2 {
+    text-shadow: 2px 2px 5px darkgrey;
+    font-family: 'Playwrite DE VA', cursive;
+}
